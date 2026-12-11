@@ -15,14 +15,6 @@
     "available": true,
     "image": ""
   },
-  "https://guitarsgarden.com/collections/fftl/products/fftl-classic-model-electric-guitars-red-color": {
-    "title": "Firefly FFTL Classic Model ELECTRIC GUITARS (Red Paisley Color )",
-    "collection": "FFTL",
-    "url": "https://guitarsgarden.com/collections/fftl/products/fftl-classic-model-electric-guitars-red-color",
-    "price": "Unknown",
-    "available": true,
-    "image": ""
-  },
   "https://guitarsgarden.com/collections/fftl/products/firefly-fftl-classic-plus-model-ash-wood-body-electric-guitars-sunburst-color": {
     "title": "New Firefly FFTL Classic Plus Model Ash Wood Body Electric Guitar ( Sunburst Color)",
     "collection": "FFTL",
@@ -79,14 +71,6 @@
     "available": true,
     "image": ""
   },
-  "https://guitarsgarden.com/collections/fftl/products/new-firefly-fftl-classic-model-electric-guitar-yellow-color-1": {
-    "title": "New Firefly FFTL Classic Model Electric Guitar (Yellow Color)",
-    "collection": "FFTL",
-    "url": "https://guitarsgarden.com/collections/fftl/products/new-firefly-fftl-classic-model-electric-guitar-yellow-color-1",
-    "price": "Unknown",
-    "available": true,
-    "image": ""
-  },
   "https://guitarsgarden.com/collections/fftl/products/new-fftl-classic-model-electric-guitars-blue-color": {
     "title": "NEW FFTL Classic Model ELECTRIC GUITARS ( Blue Color )",
     "collection": "FFTL",
@@ -123,6 +107,38 @@
     "title": "New Firefly FFLX Electric Guitar (White Color)",
     "collection": "FFVX",
     "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-fflx-electric-guitar-white-color",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
+  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-snow-falcon-color": {
+    "title": "New Firefly FFVX Electric Guitar (White Color)",
+    "collection": "FFVX",
+    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-snow-falcon-color",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
+  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-galaxy-style-scorpions-matthias-jabs-electric-guitar-black-color": {
+    "title": "New Firefly FFVX Galaxy Style Scorpions Matthias Jabs Electric Guitar With Flyd Rose Tremolo (Black Color)",
+    "collection": "FFVX",
+    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-galaxy-style-scorpions-matthias-jabs-electric-guitar-black-color",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
+  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-black-color-10": {
+    "title": "New Firefly FFVX Electric Guitar With Licensed Floyd Rose Special Tremolo (Black Color)",
+    "collection": "FFVX",
+    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-black-color-10",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
+  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-with-licensed-floyd-rose-special-tremolo-purple-color": {
+    "title": "New Firefly FFVX Electric Guitar With Licensed Floyd Rose Special Tremolo  (Purple Color)",
+    "collection": "FFVX",
+    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-with-licensed-floyd-rose-special-tremolo-purple-color",
     "price": "Unknown",
     "available": true,
     "image": ""
