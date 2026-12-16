@@ -71,14 +71,6 @@
     "available": true,
     "image": ""
   },
-  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-nature-color": {
-    "title": "New Firefly FFVX Electric Guitar (Nature Color)",
-    "collection": "FFVX",
-    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-nature-color",
-    "price": "Unknown",
-    "available": true,
-    "image": ""
-  },
   "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-black-color-7": {
     "title": "New Firefly FFVX Electric Guitar (Black Color)",
     "collection": "FFVX",
@@ -103,6 +95,14 @@
     "available": true,
     "image": ""
   },
+  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-fflv-electric-guitar-retro-black-white-color": {
+    "title": "New Firefly FFLV Electric Guitar (Retro Black&White Color)",
+    "collection": "FFVX",
+    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-fflv-electric-guitar-retro-black-white-color",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
   "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-with-licensed-floyd-rose-special-tremolo-purple-color": {
     "title": "New Firefly FFVX Electric Guitar With Licensed Floyd Rose Special Tremolo  (Purple Color)",
     "collection": "FFVX",
@@ -115,14 +115,6 @@
     "title": "New Firefly FFVX Electric Guitar With Licensed Floyd Rose Special Tremolo (Black Color)",
     "collection": "FFVX",
     "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-black-color-10",
-    "price": "Unknown",
-    "available": true,
-    "image": ""
-  },
-  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-fflv-electric-guitar-retro-black-white-color": {
-    "title": "New Firefly FFLV Electric Guitar (Retro Black&White Color)",
-    "collection": "FFVX",
-    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-fflv-electric-guitar-retro-black-white-color",
     "price": "Unknown",
     "available": true,
     "image": ""
