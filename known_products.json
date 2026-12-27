@@ -1,4 +1,12 @@
 {
+  "https://guitarsgarden.com/collections/fftl/products/baritone-fftl-classic-model-electric-guitars-metallic-gray-color": {
+    "title": "Firefly Baritone FFTL Classic Model ELECTRIC GUITARS ( Metallic Gray Color )",
+    "collection": "FFTL",
+    "url": "https://guitarsgarden.com/collections/fftl/products/baritone-fftl-classic-model-electric-guitars-metallic-gray-color",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
   "https://guitarsgarden.com/collections/fftl/products/fftl-classic-model-electric-guitars-white-color": {
     "title": "NEW FFTL Classic Model ELECTRIC GUITARS ( White Color )",
     "collection": "FFTL",
@@ -47,10 +55,10 @@
     "available": true,
     "image": ""
   },
-  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-black-color-7": {
-    "title": "New Firefly FFVX Electric Guitar (Black Color)",
+  "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-nature-color": {
+    "title": "New Firefly FFVX Electric Guitar (Nature Color)",
     "collection": "FFVX",
-    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-black-color-7",
+    "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-nature-color",
     "price": "Unknown",
     "available": true,
     "image": ""
@@ -83,6 +91,22 @@
     "title": "New Firefly FFVX Electric Guitar With Licensed Floyd Rose Special Tremolo (Black Color)",
     "collection": "FFVX",
     "url": "https://guitarsgarden.com/collections/ffvx/products/new-firefly-ffvx-electric-guitar-black-color-10",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
+  "https://guitarsgarden.com/collections/sg/products/firefly-ffst-classic-model-ash-wood-guitar-body-electric-guitars-sunburst-color": {
+    "title": "Firefly FFST CLASSIC MODEL ASH WOOD GUITAR BODY ELECTRIC GUITARS (SUNBURST Color)",
+    "collection": "SG",
+    "url": "https://guitarsgarden.com/collections/sg/products/firefly-ffst-classic-model-ash-wood-guitar-body-electric-guitars-sunburst-color",
+    "price": "Unknown",
+    "available": true,
+    "image": ""
+  },
+  "https://guitarsgarden.com/collections/sg/products/ffst-classic-model-electric-guitars-chameleon-blue-color-bpn": {
+    "title": "Firefly FFST CLASSIC MODEL ELECTRIC GUITARS( Chameleon Blue Color )BPN",
+    "collection": "SG",
+    "url": "https://guitarsgarden.com/collections/sg/products/ffst-classic-model-electric-guitars-chameleon-blue-color-bpn",
     "price": "Unknown",
     "available": true,
     "image": ""
